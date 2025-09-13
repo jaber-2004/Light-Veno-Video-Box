@@ -1,0 +1,57 @@
+/* All common css start  */
+* {
+  margin: 0%;
+  padding: 0%;
+}
+a {
+  text-decoration: none;
+}
+ul,
+li {
+  list-style-type: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span {
+  margin: 0%;
+  padding: 0%;
+  line-height: 0.8;
+}
+/* All common css end */
+#lightBox {
+  padding: 50px 0;
+  background-color: teal;
+}
+#venoBox {
+  padding: 50px 0;
+  background-color: coral;
+}
+.videoBox {
+  text-align: center;
+  position: relative;
+}
+.videoBox img {
+  border-radius: 10px;
+}
+.videoBox i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  color: rgb(255, 0, 51);
+}
+.videoBox h4 {
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 20px;
+  font-weight: 500;
+  color: #ffffff;
+}
